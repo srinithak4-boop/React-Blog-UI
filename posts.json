@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "React Basics",
+    "description": "Learn the fundamentals of React components."
+  },
+  {
+    "id": 2,
+    "title": "HTML5",
+    "description": "Semantic HTML structure for modern websites."
+  },
+  {
+    "id": 3,
+    "title": "CSS Flexbox",
+    "description": "Build responsive layouts using Flexbox."
+  },
+  {
+    "id": 4,
+    "title": "JavaScript ES6",
+    "description": "Understand arrow functions, let/const, and more."
+  }
+]
